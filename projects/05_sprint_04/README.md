@@ -13,4 +13,16 @@
 
 ## Решение
 
-Задание на ревью: https://drive.google.com/file/d/1SPc15BlCjhtPW1lwN_yE-nNHsLAXOCl8/view?usp=sharing
+*Задание на ревью: https://drive.google.com/file/d/1SPc15BlCjhtPW1lwN_yE-nNHsLAXOCl8/view?usp=sharing*
+
+Решение в виде единого файла: ... (*прикрепить после ревью*)
+
+### логическая ER-диаграмма в нотации Чена
+
+
+### логическая ER-диаграмма в нотации Crow’s Foot
+
+
+### приведение логической ER-модели к третьей нормальной форме
+
+
