@@ -22,6 +22,7 @@
 *Задание на ревью: https://drive.google.com/file/d/1SPc15BlCjhtPW1lwN_yE-nNHsLAXOCl8/view?usp=sharing*
 
 Решение в виде единого файла drawio:  (*прикрепить после ревью*)
+
 Ниже - то же самое в формате markdown-файла
 
 ### Логическая ER-диаграмма в нотации Чена
