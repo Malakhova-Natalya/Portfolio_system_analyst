@@ -17,6 +17,12 @@
 
 Решение в виде единого файла: ... (*прикрепить после ревью*)
 
+UML Use Case
+![cover](https://github.com/Malakhova-Natalya/Portfolio_system_analyst/blob/main/projects/05_sprint_04/Use%20Case.png)
+
+Варианты использования
+![cover](https://github.com/Malakhova-Natalya/Portfolio_system_analyst/blob/main/projects/05_sprint_04/%D0%92%D0%98%201.png)
+![cover](https://github.com/Malakhova-Natalya/Portfolio_system_analyst/blob/main/projects/05_sprint_04/%D0%92%D0%98%202.png)
 ### Логическая ER-диаграмма в нотации Чена
 
 
@@ -25,7 +31,6 @@
 
 ### Приведение логической ER-модели к третьей нормальной форме
 
-<img width="12208" height="9368" alt="image" src="https://github.com/user-attachments/assets/5cb05d25-80c0-4bb8-a92f-ec8a6f26b110" />
 
 
 
