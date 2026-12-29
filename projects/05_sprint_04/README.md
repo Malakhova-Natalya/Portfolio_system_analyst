@@ -25,6 +25,7 @@
 
 ### Приведение логической ER-модели к третьей нормальной форме
 
-<img width="12208" height="9368" alt="image" src="https://github.com/user-attachments/assets/8b23c507-1f9f-407a-8ad4-96f379a29f5a" />
+<img width="12208" height="9368" alt="image" src="https://github.com/user-attachments/assets/5cb05d25-80c0-4bb8-a92f-ec8a6f26b110" />
+
 
 
