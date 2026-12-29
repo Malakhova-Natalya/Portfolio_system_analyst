@@ -9,7 +9,7 @@
 - валидировать получившуюся ER-диаграмму в нотации Crow’s Foot
 - привести логическую ER-модель к третьей нормальной форме
 
-## Исходные данные
+## Вводные данные
 ### UML Use Case
 ![cover](https://github.com/Malakhova-Natalya/Portfolio_system_analyst/blob/main/projects/05_sprint_04/Use%20Case.png)
 
