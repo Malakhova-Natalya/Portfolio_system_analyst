@@ -8,6 +8,6 @@
 | 01_sprint_01 | [Понимание профессии системного аналитика](https://github.com/Malakhova-Natalya/Portfolio_system_analyst/tree/main/projects/01_sprint_01) | 26 окт. - 8 нояб. | v | v |
 | 02_sprint_02 | [Разработка требований](https://github.com/Malakhova-Natalya/Portfolio_system_analyst/tree/main/projects/02_sprint_02) | 9 - 22 нояб. | v | v |
 | 03_project_01 |  |  |  |  |
-| 04_project_03 |  |  |  |  |
-| 05_project_04 |  |  |  |  |
+| 04_sprint_03 |  |  |  |  |
+| 05_sprint_04 |  |  |  |  |
 | 06_project_02 |  |  |  |  |
