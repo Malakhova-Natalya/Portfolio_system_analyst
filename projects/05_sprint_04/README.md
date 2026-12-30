@@ -19,7 +19,7 @@
 
 ## Решение
 
-*Задание на ревью: https://drive.google.com/file/d/1SPc15BlCjhtPW1lwN_yE-nNHsLAXOCl8/view?usp=sharing*
+*Задание на ревью - файлы на гугл диске :https://drive.google.com/drive/my-drive?hl=ru*
 
 Решение в виде единого файла drawio:  (*прикрепить после ревью*)
 
